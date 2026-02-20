@@ -1,0 +1,92 @@
+/* Your Preferred Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.locker-container {
+  background: #333;
+  padding: 25px;
+  border-radius: 16px;
+  width: 380px; /* Slightly wider to accommodate larger text */
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.screen {
+  background: #222;
+  color: #00ff00;
+  height: 80px; /* Taller screen for bigger text */
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem; /* Larger display text */
+  font-weight: bold;
+  border: 3px solid #444;
+  padding: 10px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-auto-rows: 75px; /* Taller buttons to match large font */
+  gap: 12px;
+}
+
+button {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  font-size: 1.8rem; /* Large, clear numbers */
+  font-weight: 800;
+  border: none;
+  border-radius: 8px;
+  background-color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:active {
+  background-color: #bbb;
+  transform: translateY(2px);
+}
+
+/* Functional Buttons - scaling font size for longer words */
+.btn-enter { 
+  background: #4caf50; 
+  color: white; 
+  font-size: 1.2rem; /* Scaled down slightly so "ENTER" fits */
+}
+
+.btn-reset { 
+  background: #f44336; 
+  color: white; 
+  font-size: 1.2rem; 
+}
+
+.btn-func { 
+  background: #2196f3; 
+  color: white; 
+  font-size: 1.2rem; 
+}
+
+.btn-info { 
+  background: #ff9800; 
+  color: white; 
+  font-size: 1rem; /* "NAME" and "SUBJ" are smaller but still bold */
+}
